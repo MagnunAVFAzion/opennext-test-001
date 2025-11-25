@@ -1,0 +1,58 @@
+{
+  "name": "opennext-test-001",
+  "bucket": "opennext-test-001",
+  "preset": "opennextjs",
+  "env": "production",
+  "prefix": "20251125143510",
+  "not-first-run": true,
+  "function": {
+    "id": 50920,
+    "name": "__DEFAULT__",
+    "file": ".edge/worker.js",
+    "args": "./azion/args.json",
+    "instance-id": 45606,
+    "instance-name": "__DEFAULT__",
+    "cache-id": 267759
+  },
+  "application": {
+    "id": 1764083457,
+    "name": "__DEFAULT__"
+  },
+  "domain": {
+    "id": 1764083941,
+    "name": "opennext-test-001",
+    "domain_name": "w34ed4jdg8.map.azionedge.net",
+    "url": "https://w34ed4jdg8.map.azionedge.net"
+  },
+  "rt-purge": {
+    "purge_on_publish": true
+  },
+  "origin": [
+    {
+      "origin-id": 249338,
+      "origin-key": "620a49eb-aa52-4b59-ad3a-f176750b51c4",
+      "name": "origin-storage-default"
+    }
+  ],
+  "rules-engine": {
+    "created": false,
+    "rules": [
+      {
+        "id": 498522,
+        "name": "Set storage origin for all requests _next_static",
+        "phase": "request"
+      },
+      {
+        "id": 498523,
+        "name": "Deliver Static Assets",
+        "phase": "request"
+      },
+      {
+        "id": 498524,
+        "name": "Execute Edge Function",
+        "phase": "request"
+      }
+    ]
+  },
+  "cache-settings": []
+}
